@@ -631,7 +631,7 @@ const originalQuizData = [
             { text_en: "nibble", text_ar: "نيبل" }, 
             { text_en: "word", text_ar: "كلمة" }
         ], 
-        correctAnswer: "",
+        correctAnswer: "A",
         explanation_en: "Resolution is often expressed in bits (e.g., image resolution).",
         explanation_ar: "غالبًا ما يتم التعبير عن الدقة بالبت (مثل دقة الصورة)."
     },
